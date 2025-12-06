@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: Ubuntu, sans-serif;
+    line-height: 1.6;
+    color: #726e6e;
+    background-color: #0C0C0C;
+}
+
+
+
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #0C0C0C;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+
+.textwhite {
+    color: #DADADA;
+}
+
+
+
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+
+
+.nav-right a {
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 2rem;
+    font-weight: 500;
+}
+
+
+
+
+.nav-right a:hover {
+    color: #666;
+}
+
+
+
+
+.container {
+    margin-top: 80px;
+}
+
+
+
+
+/* Hero Section */
+.hero {
+    height: 665px;
+    padding: 3rem 2rem;
+    background-color: #0C0C0C;
+    background-image: radial-gradient(ellipse at 50%, #6B968F 0%, #24325D 40%, #0F1227 65%, #0C0C0C 70%);
+    text-align: center;
+    border: 5px solid #0C0C0C;
+}
+
+
+
+
+.hero h1 {
+    font-size: 5rem;
+    padding-top: 15%;
+    justify-content: center;
+    vertical-align: middle;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+
+
+
+/* Projects Display Section */
+.projects-display-section {
+    width: 100%;
+    padding: 4rem 2rem;
+    background-color: #0C0C0C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 6rem;
+    width: 100%;
+    max-width: 1400px;
+}
+
+
+.project-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+}
+
+
+/* Glow effect using ::before pseudo-element */
+.project-item::before {
+    content: '';
+    position: absolute;
+    width: 410px;
+    height: 410px;
+    background: radial-gradient(circle at center, #6B968F 50%, #24325D 30%, #0C0C0C 65%);
+    border-radius: 50%;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+    filter: blur(12px);
+    transition: all 0.3s ease;
+}
+
+
+.project-item:hover::before {
+    width: 380px;
+    height: 380px;
+    filter: blur(22px);
+}
+
+
+.project-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+
+.project-image:hover {
+    transform: scale(1.1);
+}
+
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.project-label {
+    color: #DADADA;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+
+/* About Section - Two Column Layout (Image Left, Text Right) */
+.about-section {
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    min-height: 500px;
+    background-color: #0C0C0C;
+}
+
+
+
+
+/* About - Image (Left) */
+.about-image {
+    flex: 0 0 50%;
+    background-color: #0C0C0C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    padding-right: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+
+
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+
+
+
+.photo {
+    height: 560px;
+    width: 560px;
+    border-radius: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+
+
+
+/* About - Text Content (Right) */
+.about-text {
+    flex: 0 0 50%;
+    background-color: #0C0C0C;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 2rem;
+    padding-right: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+
+
+
+.about-text-section {
+    width: 100%;
+    max-width: 800px;
+}
+
+
+
+
+.about-header {
+    margin-bottom: 2rem;
+    padding: 0;
+    text-align: left;
+}
+
+
+
+
+.about-header h2 {
+    color: #DADADA;
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+
+
+
+.about-content {
+    color: #DADADA;
+    padding: 0;
+    text-align: left;
+}
+
+
+
+
+.about-content p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+
+
+
+/* Link styling */
+.about-content a {
+    color: #6B968F;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+
+
+.about-content a:hover {
+    color: #8DB5AD;
+    text-decoration: underline;
+}
